@@ -145,6 +145,11 @@ voxel "KVX/ANIM/2275.KVX"	{ tile 2277 rotate }	  // RESPAWN				// fgsfds
 voxel "KVX/ANIM/2278.KVX"	{ tile 2278 rotate }	  // RESPAWN_G 				// fgsfds
 voxel "KVX/ANIM/2275.KVX"	{ tile 2279 rotate }	  // RESPAWN 				// fgsfds
 
+voxel "KVX/ANIM/2320.KVX"	{ tile 2320 }			  // TRAIN_WHEELS_A 		// Dzierzan
+voxel "KVX/ANIM/2321.KVX"	{ tile 2321 }			  // TRAIN_WHEELS_B 		// Dzierzan
+voxel "KVX/ANIM/2322.KVX"	{ tile 2322 }			  // TRAIN_WHEELS_C 		// Dzierzan
+voxel "KVX/ANIM/2323.KVX"	{ tile 2323 }			  // TRAIN_WHEELS_D			// Dzierzan
+
 voxel "KVX/ANIM/2400.KVX"  { tile 2400 }		      // MIME_A 				// Chillo
 voxel "KVX/ANIM/2401.KVX"  { tile 2401 }		      // MIME_B 				// Chillo
 voxel "KVX/ANIM/2402.KVX"  { tile 2402 }		      // MIME_C 				// Chillo
@@ -299,7 +304,7 @@ voxel "KVX/PROPS/0697.KVX"	{ tile 697 }  			  // HANGING_BODY 			// Dzierzan
 voxel "KVX/PROPS/0698.KVX"	{ tile 698 }  			  // CORPSE					// Chillo
 voxel "KVX/PROPS/0703.KVX"	{ tile 703 }  			  // WOODEN CROSS			// fgsfds
 voxel "KVX/PROPS/0707.KVX"	{ tile 707 }  			  // VASE					// Dzierzan
-voxel "KVX/PROPS/0708.KVX"	{ tile 708 }  			  // TRAIN_WHEELS			// Chillo
+voxel "KVX/PROPS/0708.KVX"	{ tile 708 }  			  // TRAIN_WHEELS			// Dzierzan
 voxel "KVX/PROPS/0715.KVX"	{ tile 715 }  			  // KNIGHT_ARMOUR			// Dzierzan
 voxel "KVX/PROPS/0712.KVX"	{ tile 712 }  			  // JUG 					// warezeater
 voxel "KVX/PROPS/0738.KVX"	{ tile 738 }  			  // COWSKULL				// Chillo
